@@ -1,22 +1,4 @@
-Multiple Run-Time Permission
-Skip to content
-This repository
-Search
-Pull requests
-Issues
-Gist
- @Priyanka-Mohanty
-Priyanka-Mohanty/MultipleRunTimePermission
- Code  Issues 0  Pull requests 0  Wiki  Pulse  Graphs  Settings
-New project site
-Create a new GitHub Pages site for your project.
-Project name 
-Multiple Run Time Permission
-Tagline 
-Body
- Markdown supported
-h1 h2 h3      B i         
-# Requesting Permissions at Run Time
+# Multiple Run-Time Permission
 
 Beginning in Android 6.0 (API level 23), users grant permissions to apps while the app is running, not when they install the app. This approach streamlines the app install process, since the user does not need to grant permissions when they install or update the app. It also gives the user more control over the app's functionality; for example, a user could choose to give a camera app access to the camera but not to the device location. The user can revoke the permissions at any time, by going to the app's Settings screen.
 
